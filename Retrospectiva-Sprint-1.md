@@ -1,8 +1,8 @@
 * **Didac:**
     * **¿Qué ha ido mal en el proyecto?**  
-    
+    He tenido que buscar algo de información a la hora de mandar un 'login' de una página a otra, lo que me ha llevado tiempo extra en algunas especificaciones.
     * **¿Qué se podría mejorar?**  
-    
+    Tener mejor los conocimientos necesarios para realizar algunas especificaciones y no tener que ocupar parte del tiempo en encontrar información para realizar la tarea.
 * **Joel:**
     * **¿Qué ha ido mal en el proyecto?**  
     
